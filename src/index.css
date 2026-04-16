@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 120 20% 98%;
+    --foreground: 150 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 12%;
+
+    --primary: 142 55% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 60% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 120 15% 93%;
+    --muted-foreground: 150 10% 45%;
+
+    --accent: 45 90% 55%;
+    --accent-foreground: 150 30% 12%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 15% 88%;
+    --input: 120 15% 88%;
+    --ring: 142 55% 35%;
+
+    --radius: 0.75rem;
+
+    --earth: 30 40% 45%;
+    --earth-foreground: 0 0% 100%;
+    --sky: 200 70% 55%;
+    --sky-foreground: 0 0% 100%;
+    --harvest: 45 90% 55%;
+    --harvest-foreground: 150 30% 12%;
+    --leaf: 142 55% 35%;
+    --leaf-light: 142 40% 90%;
+    --danger: 0 72% 51%;
+    --warning: 38 92% 50%;
+    --success: 142 76% 36%;
+
+    --sidebar-background: 142 30% 96%;
+    --sidebar-foreground: 150 30% 12%;
+    --sidebar-primary: 142 55% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 25% 90%;
+    --sidebar-accent-foreground: 150 30% 12%;
+    --sidebar-border: 120 15% 88%;
+    --sidebar-ring: 142 55% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-farm {
+    background: linear-gradient(135deg, hsl(142, 55%, 35%), hsl(142, 45%, 28%));
+  }
+  .gradient-sky {
+    background: linear-gradient(135deg, hsl(200, 70%, 55%), hsl(200, 60%, 45%));
+  }
+  .gradient-harvest {
+    background: linear-gradient(135deg, hsl(45, 90%, 55%), hsl(38, 92%, 50%));
+  }
+  .gradient-hero {
+    background: linear-gradient(160deg, hsl(142, 55%, 35%) 0%, hsl(142, 45%, 28%) 40%, hsl(200, 60%, 40%) 100%);
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(142, 55%, 35%), hsl(200, 70%, 55%));
+  }
+}
